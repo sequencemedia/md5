@@ -1,6 +1,6 @@
 {
   "name": "@sequencemedia/md5",
-  "version": "0.1.226",
+  "version": "0.1.227",
   "description": "Hashing with MD5",
   "main": "./index.mjs",
   "type": "module",
